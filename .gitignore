@@ -1,0 +1,12 @@
+node_modules/
+.idea/
+*.iml
+.env
+.env*.local
+dist/
+engine/out/
+engine/target/
+engine/results/
+test-results/
+playwright-report/
+supabase/local/enabled

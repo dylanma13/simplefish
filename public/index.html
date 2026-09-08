@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="java" />
+    <title>Knightwise • Chess analysis</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/pieces.css" />
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/icons.js"></script>
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <strong
+          ><span class="logo cg-wrap"><piece class="knight white"></piece></span>Knightwise</strong
+        >
+        <button id="library"><i data-lucide="library"></i>Library</button>
+        <button id="import"><i data-lucide="upload"></i>Import<span>game</span></button>
+        <button id="new" class="primary"><i data-lucide="plus"></i>New<span>game</span></button>
+      </nav>
+    </header>
+    <main>
+      <section>
+        <div class="heading">
+          <h1 id="title"></h1>
+          <span id="turn"></span
+          ><button id="flip" title="Flip board"><i data-lucide="arrow-up-down"></i></button>
+        </div>
+        <div id="board" class="cg-wrap"></div>
+        <div class="controls">
+          <button id="start" title="First position"><i data-lucide="chevrons-left"></i></button>
+          <button id="prev" title="Previous move"><i data-lucide="chevron-left"></i></button>
+          <b id="count"></b>
+          <button id="next" title="Next move"><i data-lucide="chevron-right"></i></button>
+          <button id="end" title="Last position"><i data-lucide="chevrons-right"></i></button>
+        </div>
+        <button id="restore" hidden>Return to original game</button>
+      </section>
+      <aside>
+        <article id="tools">
+          <div class="tabs" role="group" aria-label="Study tools">
+            <button data-view="analysis" aria-pressed="true">
+              <i data-lucide="scan-search"></i>Analysis
+            </button>
+            <button data-view="coach"><i data-lucide="messages-square"></i>Coach</button>
+            <button data-view="report">
+              <i data-lucide="chart-no-axes-combined"></i>Game review
+            </button>
+          </div>
+          <div class="row" id="settings">
+            <div class="engine"><span></span>Stockfish 18 <small id="depth"></small></div>
+            <select aria-label="Explanation detail" id="detail">
+              <option>Brief</option>
+              <option selected>Standard</option>
+              <option>Detailed</option>
+            </select>
+          </div>
+          <div id="analysis">
+            <div id="views" role="group" aria-label="Analysis view">
+              <button id="suggestions" aria-pressed="true">Next moves</button>
+              <button id="lastMove" aria-pressed="false">Last move</button>
+              <button id="strategy" aria-pressed="false">Threats &amp; plans</button>
+            </div>
+            <div id="review" aria-live="polite" hidden></div>
+            <div id="lines" aria-live="polite"></div>
+            <div id="ideas" aria-live="polite" hidden></div>
+          </div>
+          <div id="coach" hidden>
+            <div id="conversation" role="log"></div>
+            <div id="topics">
+              <button>Best move</button><button>Threats</button><button>My plan</button
+              ><button>Last move</button><button>Tactics</button>
+            </div>
+            <form id="question">
+              <input
+                id="query"
+                required
+                maxlength="300"
+                placeholder="Try “What if I play d4?”"
+                aria-label="Ask about this position"
+              />
+              <button class="primary">Ask</button>
+            </form>
+            <p class="note" id="coachType">
+              Stockfish coach · Answers use this position and its engine lines.
+            </p>
+          </div>
+          <div id="report" hidden>
+            <h2>Full game review</h2>
+            <p id="progress" role="status"></p>
+            <progress id="meter" value="0" max="1"></progress>
+            <div class="actions">
+              <button id="run" class="primary">Analyze game</button
+              ><button id="save">Save to library</button>
+            </div>
+            <div id="results"></div>
+          </div>
+        </article>
+        <article>
+          <div class="row">
+            <h2><i data-lucide="history"></i>Move history</h2>
+            <button id="copy" title="Copy PGN"><i data-lucide="copy"></i></button>
+          </div>
+          <div id="history"></div>
+        </article>
+      </aside>
+    </main>
+    <footer>
+      <a href="https://github.com/nmrugg/stockfish.js">Stockfish.js 18</a> ·
+      <a href="/notices.txt">Credits and licenses</a>
+    </footer>
+    <dialog>
+      <form method="dialog">
+        <h2 id="prompt"></h2>
+        <div id="fields"></div>
+        <p id="error" role="alert"></p>
+        <div class="row">
+          <button value="cancel" formnovalidate>Cancel</button
+          ><button class="primary" id="ok">Continue</button>
+        </div>
+      </form>
+    </dialog>
+  </body>
+</html>

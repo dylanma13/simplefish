@@ -2,6 +2,8 @@
   "name": "simplefish",
   "private": true,
   "scripts": {
+    "engine:build": "node engine/build.mjs",
+    "engine:uci": "java -cp engine/out simplefish.Uci",
     "engine:web": "mvn -f engine/pom.xml process-classes"
   },
   "dependencies": {

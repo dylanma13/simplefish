@@ -2,6 +2,8 @@
   "name": "simplefish",
   "private": true,
   "scripts": {
+    "start": "npm run build && java -cp engine/out Server",
+    "build": "node engine/build.mjs && tsc && node build.mjs",
     "engine:build": "node engine/build.mjs",
     "engine:uci": "java -cp engine/out simplefish.Uci",
     "engine:web": "mvn -f engine/pom.xml process-classes"

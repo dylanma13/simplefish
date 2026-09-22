@@ -4,6 +4,8 @@
   "scripts": {
     "start": "npm run build && java -cp engine/out Server",
     "build": "node engine/build.mjs && tsc && node build.mjs",
+    "db:start": "node supabase/local/start.mjs",
+    "db:stop": "node supabase/local/start.mjs --stop",
     "engine:build": "node engine/build.mjs",
     "engine:uci": "java -cp engine/out simplefish.Uci",
     "engine:web": "mvn -f engine/pom.xml process-classes"

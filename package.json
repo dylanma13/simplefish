@@ -10,6 +10,7 @@
     "engine:build": "node engine/build.mjs",
     "engine:uci": "java -cp engine/out simplefish.Uci",
     "engine:web": "mvn -f engine/pom.xml process-classes",
+    "engine:match": "node engine/match.mjs",
     "engine:test": "node engine/build.mjs && java -cp engine/out simplefish.Perft && java -cp engine/out simplefish.KpkCheck && java -cp engine/out simplefish.NetworkCheck && java -cp engine/out simplefish.BookCheck && tsx engine/check.ts",
     "engine:audit": "node engine/build.mjs && tsx engine/corpus.ts && tsx engine/audit.ts"
   },

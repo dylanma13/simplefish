@@ -1,0 +1,193 @@
+budget and opponent,opening,simplefish_color,score,termination,plies
+"20,000 nodes · 1320",Italian,b,1,checkmate,58
+"20,000 nodes · 1320",Italian,w,1,checkmate,55
+"20,000 nodes · 1320",Queen’s Gambit,b,1,checkmate,60
+"20,000 nodes · 1320",Queen’s Gambit,w,1,checkmate,31
+"20,000 nodes · 1320",Sicilian,b,1,checkmate,64
+"20,000 nodes · 1320",Sicilian,w,1,checkmate,85
+"20,000 nodes · 1320",English,b,1,checkmate,36
+"20,000 nodes · 1320",English,w,1,checkmate,65
+"20,000 nodes · 1320",Caro-Kann,b,1,checkmate,62
+"20,000 nodes · 1320",Caro-Kann,w,1,checkmate,39
+"20,000 nodes · 1320",King’s Indian,b,1,checkmate,76
+"20,000 nodes · 1320",King’s Indian,w,1,checkmate,63
+"20,000 nodes · 1320",Ruy Lopez,b,1,checkmate,38
+"20,000 nodes · 1320",Ruy Lopez,w,1,checkmate,33
+"20,000 nodes · 1320",Slav,b,1,checkmate,52
+"20,000 nodes · 1320",Slav,w,1,checkmate,71
+"20,000 nodes · 1320",French,b,1,checkmate,34
+"20,000 nodes · 1320",French,w,1,checkmate,67
+"20,000 nodes · 1320",Nimzo-Indian,b,1,checkmate,50
+"20,000 nodes · 1320",Nimzo-Indian,w,1,checkmate,55
+"20,000 nodes · 1320",Scotch,b,1,checkmate,44
+"20,000 nodes · 1320",Scotch,w,1,checkmate,35
+"20,000 nodes · 1320",Catalan,b,1,checkmate,56
+"20,000 nodes · 1320",Catalan,w,1,checkmate,71
+"20,000 nodes · 1800",Italian,b,1,checkmate,44
+"20,000 nodes · 1800",Italian,w,1,checkmate,79
+"20,000 nodes · 1800",Queen’s Gambit,b,1,checkmate,92
+"20,000 nodes · 1800",Queen’s Gambit,w,1,checkmate,51
+"20,000 nodes · 1800",Sicilian,b,1,checkmate,48
+"20,000 nodes · 1800",Sicilian,w,1,checkmate,67
+"20,000 nodes · 1800",English,b,1,checkmate,62
+"20,000 nodes · 1800",English,w,1,checkmate,75
+"20,000 nodes · 1800",Caro-Kann,b,1,checkmate,42
+"20,000 nodes · 1800",Caro-Kann,w,1,checkmate,61
+"20,000 nodes · 1800",King’s Indian,b,1,checkmate,64
+"20,000 nodes · 1800",King’s Indian,w,1,checkmate,149
+"20,000 nodes · 1800",Ruy Lopez,b,1,checkmate,60
+"20,000 nodes · 1800",Ruy Lopez,w,1,checkmate,71
+"20,000 nodes · 1800",Slav,b,1,checkmate,90
+"20,000 nodes · 1800",Slav,w,1,checkmate,49
+"20,000 nodes · 1800",French,b,1,checkmate,100
+"20,000 nodes · 1800",French,w,1,checkmate,69
+"20,000 nodes · 1800",Nimzo-Indian,b,1,checkmate,62
+"20,000 nodes · 1800",Nimzo-Indian,w,1,checkmate,61
+"20,000 nodes · 1800",Scotch,b,1,checkmate,84
+"20,000 nodes · 1800",Scotch,w,1,checkmate,73
+"20,000 nodes · 1800",Catalan,b,1,checkmate,188
+"20,000 nodes · 1800",Catalan,w,1,checkmate,95
+"20,000 nodes · 2200",Italian,b,0,checkmate,201
+"20,000 nodes · 2200",Italian,w,1,checkmate,67
+"20,000 nodes · 2200",Queen’s Gambit,b,0,checkmate,135
+"20,000 nodes · 2200",Queen’s Gambit,w,1,checkmate,147
+"20,000 nodes · 2200",Sicilian,b,1,checkmate,98
+"20,000 nodes · 2200",Sicilian,w,1,checkmate,79
+"20,000 nodes · 2200",English,b,1,checkmate,78
+"20,000 nodes · 2200",English,w,0,checkmate,54
+"20,000 nodes · 2200",Caro-Kann,b,0,checkmate,45
+"20,000 nodes · 2200",Caro-Kann,w,1,checkmate,73
+"20,000 nodes · 2200",King’s Indian,b,1,checkmate,84
+"20,000 nodes · 2200",King’s Indian,w,1,checkmate,103
+"20,000 nodes · 2200",Ruy Lopez,b,1,checkmate,102
+"20,000 nodes · 2200",Ruy Lopez,w,1,checkmate,129
+"20,000 nodes · 2200",Slav,b,1,checkmate,76
+"20,000 nodes · 2200",Slav,w,1,checkmate,179
+"20,000 nodes · 2200",French,b,0,checkmate,175
+"20,000 nodes · 2200",French,w,1,checkmate,151
+"20,000 nodes · 2200",Nimzo-Indian,b,1,checkmate,108
+"20,000 nodes · 2200",Nimzo-Indian,w,1,checkmate,79
+"20,000 nodes · 2200",Scotch,b,1,checkmate,92
+"20,000 nodes · 2200",Scotch,w,0,checkmate,102
+"20,000 nodes · 2200",Catalan,b,1,checkmate,112
+"20,000 nodes · 2200",Catalan,w,1,checkmate,83
+"20,000 nodes · Unlimited",Italian,b,0,checkmate,125
+"20,000 nodes · Unlimited",Italian,w,0,checkmate,70
+"20,000 nodes · Unlimited",Queen’s Gambit,b,0,checkmate,63
+"20,000 nodes · Unlimited",Queen’s Gambit,w,0,checkmate,50
+"20,000 nodes · Unlimited",Sicilian,b,0,checkmate,67
+"20,000 nodes · Unlimited",Sicilian,w,0,checkmate,122
+"20,000 nodes · Unlimited",English,b,0,checkmate,47
+"20,000 nodes · Unlimited",English,w,0,checkmate,122
+"20,000 nodes · Unlimited",Caro-Kann,b,0,checkmate,59
+"20,000 nodes · Unlimited",Caro-Kann,w,0,checkmate,148
+"20,000 nodes · Unlimited",King’s Indian,b,0,checkmate,73
+"20,000 nodes · Unlimited",King’s Indian,w,0,checkmate,102
+"20,000 nodes · Unlimited",Ruy Lopez,b,0,checkmate,61
+"20,000 nodes · Unlimited",Ruy Lopez,w,0,checkmate,50
+"20,000 nodes · Unlimited",Slav,b,0,checkmate,113
+"20,000 nodes · Unlimited",Slav,w,0,checkmate,52
+"20,000 nodes · Unlimited",French,b,0,checkmate,69
+"20,000 nodes · Unlimited",French,w,0,checkmate,98
+"20,000 nodes · Unlimited",Nimzo-Indian,b,0,checkmate,95
+"20,000 nodes · Unlimited",Nimzo-Indian,w,0,checkmate,56
+"20,000 nodes · Unlimited",Scotch,b,0,checkmate,99
+"20,000 nodes · Unlimited",Scotch,w,0,checkmate,132
+"20,000 nodes · Unlimited",Catalan,b,0,checkmate,115
+"20,000 nodes · Unlimited",Catalan,w,0,checkmate,150
+75 ms · 2000,Italian,b,0,checkmate,225
+75 ms · 2000,Italian,w,1,checkmate,61
+75 ms · 2000,Queen’s Gambit,b,0,checkmate,167
+75 ms · 2000,Queen’s Gambit,w,1,checkmate,61
+75 ms · 2000,Sicilian,b,0,checkmate,213
+75 ms · 2000,Sicilian,w,1,checkmate,77
+75 ms · 2000,English,b,1,checkmate,58
+75 ms · 2000,English,w,1,checkmate,91
+75 ms · 2000,Caro-Kann,b,1,checkmate,66
+75 ms · 2000,Caro-Kann,w,1,checkmate,47
+75 ms · 2000,King’s Indian,b,1,checkmate,80
+75 ms · 2000,King’s Indian,w,1,checkmate,61
+75 ms · 2000,Ruy Lopez,b,1,checkmate,142
+75 ms · 2000,Ruy Lopez,w,1,checkmate,83
+75 ms · 2000,Slav,b,1,checkmate,80
+75 ms · 2000,Slav,w,0,checkmate,192
+75 ms · 2000,French,b,1,checkmate,136
+75 ms · 2000,French,w,1,checkmate,49
+75 ms · 2000,Nimzo-Indian,b,1,checkmate,50
+75 ms · 2000,Nimzo-Indian,w,1,checkmate,45
+75 ms · 2000,Scotch,b,1,checkmate,106
+75 ms · 2000,Scotch,w,1,checkmate,79
+75 ms · 2000,Catalan,b,1,checkmate,56
+75 ms · 2000,Catalan,w,1,checkmate,69
+75 ms · 2400,Italian,b,1,checkmate,136
+75 ms · 2400,Italian,w,1,checkmate,145
+75 ms · 2400,Queen’s Gambit,b,1,checkmate,170
+75 ms · 2400,Queen’s Gambit,w,1,checkmate,75
+75 ms · 2400,Sicilian,b,1,checkmate,110
+75 ms · 2400,Sicilian,w,0,checkmate,104
+75 ms · 2400,English,b,1,checkmate,80
+75 ms · 2400,English,w,0,checkmate,126
+75 ms · 2400,Caro-Kann,b,1,checkmate,118
+75 ms · 2400,Caro-Kann,w,1,checkmate,135
+75 ms · 2400,King’s Indian,b,0,checkmate,59
+75 ms · 2400,King’s Indian,w,1,checkmate,71
+75 ms · 2400,Ruy Lopez,b,1,checkmate,94
+75 ms · 2400,Ruy Lopez,w,0.5,repetition,73
+75 ms · 2400,Slav,b,1,checkmate,106
+75 ms · 2400,Slav,w,1,checkmate,109
+75 ms · 2400,French,b,1,checkmate,146
+75 ms · 2400,French,w,0,checkmate,70
+75 ms · 2400,Nimzo-Indian,b,1,checkmate,74
+75 ms · 2400,Nimzo-Indian,w,1,checkmate,69
+75 ms · 2400,Scotch,b,0,checkmate,91
+75 ms · 2400,Scotch,w,1,checkmate,133
+75 ms · 2400,Catalan,b,1,checkmate,92
+75 ms · 2400,Catalan,w,1,checkmate,79
+75 ms · 2600,Italian,b,0,checkmate,187
+75 ms · 2600,Italian,w,0,checkmate,154
+75 ms · 2600,Queen’s Gambit,b,1,checkmate,94
+75 ms · 2600,Queen’s Gambit,w,1,checkmate,85
+75 ms · 2600,Sicilian,b,1,checkmate,116
+75 ms · 2600,Sicilian,w,0,checkmate,284
+75 ms · 2600,English,b,1,checkmate,90
+75 ms · 2600,English,w,1,checkmate,91
+75 ms · 2600,Caro-Kann,b,1,checkmate,70
+75 ms · 2600,Caro-Kann,w,0,checkmate,184
+75 ms · 2600,King’s Indian,b,0,checkmate,93
+75 ms · 2600,King’s Indian,w,1,checkmate,161
+75 ms · 2600,Ruy Lopez,b,1,checkmate,114
+75 ms · 2600,Ruy Lopez,w,0,checkmate,174
+75 ms · 2600,Slav,b,0,checkmate,81
+75 ms · 2600,Slav,w,0,checkmate,54
+75 ms · 2600,French,b,0,checkmate,77
+75 ms · 2600,French,w,0,checkmate,222
+75 ms · 2600,Nimzo-Indian,b,1,checkmate,68
+75 ms · 2600,Nimzo-Indian,w,1,checkmate,77
+75 ms · 2600,Scotch,b,0,checkmate,127
+75 ms · 2600,Scotch,w,1,checkmate,149
+75 ms · 2600,Catalan,b,0,checkmate,105
+75 ms · 2600,Catalan,w,0,checkmate,296
+250 ms · 2400,Italian,b,1,checkmate,80
+250 ms · 2400,Italian,w,1,checkmate,129
+250 ms · 2400,Queen’s Gambit,b,1,checkmate,100
+250 ms · 2400,Queen’s Gambit,w,1,checkmate,63
+250 ms · 2400,Sicilian,b,1,checkmate,98
+250 ms · 2400,Sicilian,w,1,checkmate,71
+250 ms · 2400,English,b,1,checkmate,72
+250 ms · 2400,English,w,1,checkmate,83
+250 ms · 2400,Caro-Kann,b,0,checkmate,193
+250 ms · 2400,Caro-Kann,w,1,checkmate,103
+250 ms · 2400,King’s Indian,b,1,checkmate,170
+250 ms · 2400,King’s Indian,w,0,checkmate,226
+250 ms · 2400,Ruy Lopez,b,1,checkmate,72
+250 ms · 2400,Ruy Lopez,w,0,checkmate,154
+250 ms · 2400,Slav,b,0,checkmate,135
+250 ms · 2400,Slav,w,1,checkmate,121
+250 ms · 2400,French,b,0,checkmate,237
+250 ms · 2400,French,w,1,checkmate,59
+250 ms · 2400,Nimzo-Indian,b,1,checkmate,86
+250 ms · 2400,Nimzo-Indian,w,1,checkmate,93
+250 ms · 2400,Scotch,b,1,checkmate,60
+250 ms · 2400,Scotch,w,0,checkmate,182
+250 ms · 2400,Catalan,b,0.5,repetition,72
+250 ms · 2400,Catalan,w,0,checkmate,134

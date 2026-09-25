@@ -1,0 +1,3 @@
+sampleRow,sample,ply,fen,depth,move12,move13,unit12,score12,pv12,unit13,score13,pv13
+40,original,89,8/4b3/4P3/1k4P1/8/pp1K4/8/4R3 w - - 0 45,19,e1e5,g5g6,cp,28,e1e5 b5c6 d3c3 a3a2 c3b2 c6d6 e5a5 d6e6 g5g6 e7f6 b2b3 a2a1q a5a1 f6a1 b3b4 a1g7 b4c4 e6f5 c4c5 f5g6 c5d5,cp,706,g5g6 a3a2 d3c3 b5a4 g6g7 e7b4 c3c4 b3b2 g7g8q b2b1q g8e8 a4a3 e8a8 a3b2 a8h8 b2c2 e1b1 a2b1q h8h7 c2d2 h7b1 b4e7 b1e4 d2c1 e4e1 c1c2
+456,fresh,36,r1b2rk1/1p3pp1/2pp1qnp/p3p3/P3P3/1BPPNNPn/1P2QP1P/R4R1K b - - 0 18,19,f8e8,h3f4,cp,-41,f8e8 f3e1 c8d7 e1g2 e8e7 a1e1 a8f8 f2f3 d7e6 b3e6 f7e6 e3c4 h3g5 c4d6 g5f3 d6c4 b7b5 c4a5 f3e1 f1f6 f8f6 a5c6,cp,-211,h3f4 g3f4 g6f4 e2d2 f4d3 f3g1 d3f4 f2f3 b7b6 b3c4 f8d8 a1d1 a8a7 g1e2 c8h3 f1g1 d6d5 e2f4 f6f4

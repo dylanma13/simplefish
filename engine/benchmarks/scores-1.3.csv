@@ -1,0 +1,289 @@
+suite,version,opening,opponent,color,kind,budget,score,plies,reason,median_search_nodes,median_opponent_nodes
+challenge-1.2,1.2,Scotch Four Knights,2800,b,movetime,75,0,333,checkmate,44878,53742.0
+challenge-1.2,1.2,Scotch Four Knights,2800,w,movetime,75,0.5,400,400-ply cap,55509,49138
+challenge-1.2,1.2,Closed Spanish,2800,b,movetime,75,0,183,checkmate,39002,47753.0
+challenge-1.2,1.2,Closed Spanish,2800,w,movetime,75,1,121,checkmate,35815,45255.5
+challenge-1.2,1.2,Italian Pianissimo,2800,b,movetime,75,0,313,checkmate,50685,54160.5
+challenge-1.2,1.2,Italian Pianissimo,2800,w,movetime,75,0,146,checkmate,35654.5,43257.5
+challenge-1.2,1.2,Scandinavian,2800,b,movetime,75,0,71,checkmate,31561,42911.5
+challenge-1.2,1.2,Scandinavian,2800,w,movetime,75,0,280,checkmate,52267.0,59996.5
+challenge-1.2,1.2,Najdorf English Attack,2800,b,movetime,75,0,135,checkmate,25115.0,42256
+challenge-1.2,1.2,Najdorf English Attack,2800,w,movetime,75,0,144,checkmate,37923,47555
+challenge-1.2,1.2,Dragon,2800,b,movetime,75,0,53,checkmate,12984.0,36076
+challenge-1.2,1.2,Dragon,2800,w,movetime,75,0,72,checkmate,24665.0,39482.5
+challenge-1.2,1.2,Sveshnikov,2800,b,movetime,75,0.5,400,400-ply cap,49088.0,53227.5
+challenge-1.2,1.2,Sveshnikov,2800,w,movetime,75,0,112,checkmate,25369.0,39071.0
+challenge-1.2,1.2,Rossolimo,2800,b,movetime,75,0,251,checkmate,42167,60944.0
+challenge-1.2,1.2,Rossolimo,2800,w,movetime,75,0,64,checkmate,10387.0,39063.5
+challenge-1.2,1.2,French Winawer,2800,b,movetime,75,0,101,checkmate,20768.5,44933
+challenge-1.2,1.2,French Winawer,2800,w,movetime,75,0,182,checkmate,41398,55158
+challenge-1.2,1.2,French Advance,2800,b,movetime,75,0,65,checkmate,27316.0,41277
+challenge-1.2,1.2,French Advance,2800,w,movetime,75,1,83,checkmate,20134.0,34701
+challenge-1.2,1.2,Caro Panov,2800,b,movetime,75,0,57,checkmate,26709.0,39543
+challenge-1.2,1.2,Caro Panov,2800,w,movetime,75,0,200,checkmate,44096.5,49772.0
+challenge-1.2,1.2,Pirc Austrian,2800,b,movetime,75,0,147,checkmate,30200,43918.5
+challenge-1.2,1.2,Pirc Austrian,2800,w,movetime,75,0,102,checkmate,20473,43573
+challenge-1.2,1.2,QGD exchange,2800,b,movetime,75,0,45,checkmate,17270,42408.0
+challenge-1.2,1.2,QGD exchange,2800,w,movetime,75,0,116,checkmate,21400,46525
+challenge-1.2,1.2,Semi-Slav Meran,2800,b,movetime,75,0,53,checkmate,24043.0,37429
+challenge-1.2,1.2,Semi-Slav Meran,2800,w,movetime,75,0,96,checkmate,14928.0,39789.0
+challenge-1.2,1.2,Slav main line,2800,b,movetime,75,1,106,checkmate,37291,45730
+challenge-1.2,1.2,Slav main line,2800,w,movetime,75,0.5,400,400-ply cap,54652.0,50132.5
+challenge-1.2,1.2,Nimzo Rubinstein,2800,b,movetime,75,0,121,checkmate,17149,41292.0
+challenge-1.2,1.2,Nimzo Rubinstein,2800,w,movetime,75,1,71,checkmate,35061,46333.0
+challenge-1.2,1.2,Modern Benoni,2800,b,movetime,75,0,73,checkmate,34477,44917.0
+challenge-1.2,1.2,Modern Benoni,2800,w,movetime,75,0,150,checkmate,24900.0,39455.0
+challenge-1.2,1.2,Open Catalan,2800,b,movetime,75,0,81,checkmate,12562,42728.0
+challenge-1.2,1.2,Open Catalan,2800,w,movetime,75,1,85,checkmate,27156.0,39921
+challenge-1.2,1.2,Kings Indian classical,2800,b,movetime,75,0,131,checkmate,28030,33830.0
+challenge-1.2,1.2,Kings Indian classical,2800,w,movetime,75,0,108,checkmate,25384.5,39930.5
+challenge-1.2,1.2,Dutch Leningrad,2800,b,movetime,75,0,141,checkmate,20306,23672.5
+challenge-1.2,1.2,Dutch Leningrad,2800,w,movetime,75,1,91,checkmate,31046,27689.0
+challenge-1.2,1.2,Trompowsky,2800,b,movetime,75,0,59,checkmate,13551.0,29556
+challenge-1.2,1.2,Trompowsky,2800,w,movetime,75,0,68,checkmate,16468,19657
+challenge-1.2,1.2,English Botvinnik,2800,b,movetime,75,0,41,checkmate,16755.5,19409
+challenge-1.2,1.2,English Botvinnik,2800,w,movetime,75,0,220,checkmate,17804.5,20409.0
+challenge-1.2,1.2,Hedgehog,2800,b,movetime,75,0,207,checkmate,19270,21968.5
+challenge-1.2,1.2,Hedgehog,2800,w,movetime,75,0,200,checkmate,30786.5,25236.0
+challenge-1.2,1.2,Double fianchetto,2800,b,movetime,75,1,338,checkmate,17407,20685
+challenge-1.2,1.2,Double fianchetto,2800,w,movetime,75,0,80,checkmate,16821.5,27376.5
+challenge-1.3,1.3,Scotch Four Knights,2800,b,movetime,75,0,189,checkmate,46174,55913.5
+challenge-1.3,1.3,Scotch Four Knights,2800,w,movetime,75,0,162,checkmate,32719.5,51135.0
+challenge-1.3,1.3,Closed Spanish,2800,b,movetime,75,0,153,checkmate,39917.0,47648
+challenge-1.3,1.3,Closed Spanish,2800,w,movetime,75,0,192,checkmate,32319.0,53872.5
+challenge-1.3,1.3,Italian Pianissimo,2800,b,movetime,75,0,145,checkmate,39011,55265.0
+challenge-1.3,1.3,Italian Pianissimo,2800,w,movetime,75,0,196,checkmate,39905,48307
+challenge-1.3,1.3,Scandinavian,2800,b,movetime,75,0,87,checkmate,9338,16833.5
+challenge-1.3,1.3,Scandinavian,2800,w,movetime,75,0,68,checkmate,22432.5,29066.0
+challenge-1.3,1.3,Najdorf English Attack,2800,b,movetime,75,0,73,checkmate,12900,20220.5
+challenge-1.3,1.3,Najdorf English Attack,2800,w,movetime,75,1,137,checkmate,18382.5,17716
+challenge-1.3,1.3,Dragon,2800,b,movetime,75,0,227,checkmate,23668,29449.5
+challenge-1.3,1.3,Dragon,2800,w,movetime,75,0,148,checkmate,19942.5,26563.0
+challenge-1.3,1.3,Sveshnikov,2800,b,movetime,75,0,257,checkmate,22622.0,30372
+challenge-1.3,1.3,Sveshnikov,2800,w,movetime,75,0,200,checkmate,26558.5,35077.5
+challenge-1.3,1.3,Rossolimo,2800,b,movetime,75,0,89,checkmate,13188.5,34674
+challenge-1.3,1.3,Rossolimo,2800,w,movetime,75,0,42,checkmate,16584,36430
+challenge-1.3,1.3,French Winawer,2800,b,movetime,75,0,113,checkmate,14188.0,28637
+challenge-1.3,1.3,French Winawer,2800,w,movetime,75,0,126,checkmate,19725,30931
+challenge-1.3,1.3,French Advance,2800,b,movetime,75,0,157,checkmate,21181.0,31181
+challenge-1.3,1.3,French Advance,2800,w,movetime,75,0,124,checkmate,14747.0,30369.5
+challenge-1.3,1.3,Caro Panov,2800,b,movetime,75,0,39,checkmate,15848,38117.5
+challenge-1.3,1.3,Caro Panov,2800,w,movetime,75,0,146,checkmate,21590,34069
+challenge-1.3,1.3,Pirc Austrian,2800,b,movetime,75,0.5,244,fifty moves,22907.5,23943.0
+challenge-1.3,1.3,Pirc Austrian,2800,w,movetime,75,0,200,checkmate,20446.0,25179.0
+challenge-1.3,1.3,QGD exchange,2800,b,movetime,75,0,73,checkmate,9267,30735.5
+challenge-1.3,1.3,QGD exchange,2800,w,movetime,75,0,88,checkmate,6601,23350
+challenge-1.3,1.3,Semi-Slav Meran,2800,b,movetime,75,0,131,checkmate,17078,27298.0
+challenge-1.3,1.3,Semi-Slav Meran,2800,w,movetime,75,1,113,checkmate,22060,26815.0
+challenge-1.3,1.3,Slav main line,2800,b,movetime,75,0,181,checkmate,15224.5,23837
+challenge-1.3,1.3,Slav main line,2800,w,movetime,75,1,107,checkmate,24048.5,26788
+challenge-1.3,1.3,Nimzo Rubinstein,2800,b,movetime,75,0,111,checkmate,15964.5,20978
+challenge-1.3,1.3,Nimzo Rubinstein,2800,w,movetime,75,0.5,358,fifty moves,28352.5,21140.5
+challenge-1.3,1.3,Modern Benoni,2800,b,movetime,75,0,55,checkmate,9338.5,17166
+challenge-1.3,1.3,Modern Benoni,2800,w,movetime,75,0,196,checkmate,14457,23410
+challenge-1.3,1.3,Open Catalan,2800,b,movetime,75,1,142,checkmate,18475.0,25621.5
+challenge-1.3,1.3,Open Catalan,2800,w,movetime,75,0,154,checkmate,13973.0,27254.0
+challenge-1.3,1.3,Kings Indian classical,2800,b,movetime,75,0,115,checkmate,14537,23812.5
+challenge-1.3,1.3,Kings Indian classical,2800,w,movetime,75,0,48,checkmate,14519.5,23777.0
+challenge-1.3,1.3,Dutch Leningrad,2800,b,movetime,75,0,105,checkmate,10288,26727.5
+challenge-1.3,1.3,Dutch Leningrad,2800,w,movetime,75,0,170,checkmate,17092.0,26975.5
+challenge-1.3,1.3,Trompowsky,2800,b,movetime,75,0,75,checkmate,9772.0,21976
+challenge-1.3,1.3,Trompowsky,2800,w,movetime,75,0,144,checkmate,19397,21425
+challenge-1.3,1.3,English Botvinnik,2800,b,movetime,75,0,131,checkmate,15417,20602.5
+challenge-1.3,1.3,English Botvinnik,2800,w,movetime,75,0,102,checkmate,11310,21534
+challenge-1.3,1.3,Hedgehog,2800,b,movetime,75,1,70,checkmate,13941,18692
+challenge-1.3,1.3,Hedgehog,2800,w,movetime,75,1,373,checkmate,22886,21604.5
+challenge-1.3,1.3,Double fianchetto,2800,b,movetime,75,1,78,checkmate,10657,14125
+challenge-1.3,1.3,Double fianchetto,2800,w,movetime,75,0.5,374,fifty moves,29505,21377
+field-1.3,1.3,E20 Nimzo-Indian Defense #2,2600,b,movetime,75,0,173,checkmate,17235.5,24637
+field-1.3,1.3,E20 Nimzo-Indian Defense #2,2600,w,movetime,75,1,127,checkmate,17715.0,16731
+field-1.3,1.3,C25 Vienna Game: Vienna Gambit,2600,b,movetime,75,1,98,checkmate,17037,23909
+field-1.3,1.3,C25 Vienna Game: Vienna Gambit,2600,w,movetime,75,0,98,checkmate,17183,27526
+field-1.3,1.3,A60 Benoni Defense: Modern Variation,2600,b,movetime,75,0,103,checkmate,15996,29823.0
+field-1.3,1.3,A60 Benoni Defense: Modern Variation,2600,w,movetime,75,1,69,checkmate,9407,21392.5
+field-1.3,1.3,C00 French Defense: Two Knights Variation,2600,b,movetime,75,1,84,checkmate,18833.0,22587.0
+field-1.3,1.3,C00 French Defense: Two Knights Variation,2600,w,movetime,75,0,156,checkmate,19842.5,29326.5
+field-1.3,1.3,D44 Semi-Slav Defense: Anti-Moscow Gambit,2600,b,movetime,75,1,94,checkmate,18872,39226
+field-1.3,1.3,D44 Semi-Slav Defense: Anti-Moscow Gambit,2600,w,movetime,75,1,67,checkmate,18317.0,22181
+field-1.3,1.3,"C02 French Defense: Advance Variation, Main Line",2600,b,movetime,75,1,76,checkmate,18177.0,28033.5
+field-1.3,1.3,"C02 French Defense: Advance Variation, Main Line",2600,w,movetime,75,0,200,checkmate,19823.5,31231.5
+field-1.3,1.3,"E82 King's Indian Defense: Saemisch Variation, Double Fianchetto",2600,b,movetime,75,0,201,checkmate,17918.0,33255
+field-1.3,1.3,"E82 King's Indian Defense: Saemisch Variation, Double Fianchetto",2600,w,movetime,75,1,93,checkmate,18166,21497.0
+field-1.3,1.3,B00 St. George Defense,2600,b,movetime,75,0,73,checkmate,13887.0,16643
+field-1.3,1.3,B00 St. George Defense,2600,w,movetime,75,1,123,checkmate,15853.0,19588
+field-1.3,1.3,A00 Van Geet Opening,2600,b,movetime,75,1,140,checkmate,12743.5,19254.0
+field-1.3,1.3,A00 Van Geet Opening,2600,w,movetime,75,0,122,checkmate,10331,21485
+field-1.3,1.3,D02 Queen's Pawn Game: Zukertort Variation,2600,b,movetime,75,0,117,checkmate,20640.5,31589
+field-1.3,1.3,D02 Queen's Pawn Game: Zukertort Variation,2600,w,movetime,75,1,105,checkmate,15269,18110.5
+field-1.3,1.3,D30 Queen's Gambit Declined,2600,b,movetime,75,1,88,checkmate,15186.0,19548.0
+field-1.3,1.3,D30 Queen's Gambit Declined,2600,w,movetime,75,0,254,checkmate,15841,28912
+field-1.3,1.3,D31 Semi-Slav Defense: Noteboom Variation,2600,b,movetime,75,0,135,checkmate,17643,21363.0
+field-1.3,1.3,D31 Semi-Slav Defense: Noteboom Variation,2600,w,movetime,75,0,322,checkmate,22243,24130
+field-1.3,1.3,B50 Sicilian Defense,2600,b,movetime,75,0,263,checkmate,11232,16397.5
+field-1.3,1.3,B50 Sicilian Defense,2600,w,movetime,75,1,57,checkmate,15509,23446.5
+field-1.3,1.3,"E38 Nimzo-Indian Defense: Classical Variation, Berlin Variation",2600,b,movetime,75,0,95,checkmate,7654,10803.5
+field-1.3,1.3,"E38 Nimzo-Indian Defense: Classical Variation, Berlin Variation",2600,w,movetime,75,0.5,278,fifty moves,12582,10914
+field-1.3,1.3,"B73 Sicilian Defense: Dragon Variation, Classical Variation, Battery Variation",2600,b,movetime,75,1,78,checkmate,13422,20466
+field-1.3,1.3,"B73 Sicilian Defense: Dragon Variation, Classical Variation, Battery Variation",2600,w,movetime,75,1,241,checkmate,14985,19590.5
+field-1.3,1.3,E32 Nimzo-Indian Defense: Classical Variation,2600,b,movetime,75,0,109,checkmate,19927.5,21696
+field-1.3,1.3,E32 Nimzo-Indian Defense: Classical Variation,2600,w,movetime,75,1,131,checkmate,13731.5,16645
+field-1.3,1.3,E20 Nimzo-Indian Defense #2,2800,b,movetime,75,0,77,checkmate,12079.0,28273
+field-1.3,1.3,E20 Nimzo-Indian Defense #2,2800,w,movetime,75,0,168,checkmate,22643.0,31683.5
+field-1.3,1.3,C25 Vienna Game: Vienna Gambit,2800,b,movetime,75,0,101,checkmate,17095.0,26972
+field-1.3,1.3,C25 Vienna Game: Vienna Gambit,2800,w,movetime,75,0,56,checkmate,11772.5,29929.5
+field-1.3,1.3,A60 Benoni Defense: Modern Variation,2800,b,movetime,75,0,119,checkmate,16902,29628.0
+field-1.3,1.3,A60 Benoni Defense: Modern Variation,2800,w,movetime,75,1,87,checkmate,18331.5,23290
+field-1.3,1.3,C00 French Defense: Two Knights Variation,2800,b,movetime,75,0,113,checkmate,13830.0,39964
+field-1.3,1.3,C00 French Defense: Two Knights Variation,2800,w,movetime,75,0,92,checkmate,11117.0,28730.5
+field-1.3,1.3,D44 Semi-Slav Defense: Anti-Moscow Gambit,2800,b,movetime,75,0,95,checkmate,10776,32662.5
+field-1.3,1.3,D44 Semi-Slav Defense: Anti-Moscow Gambit,2800,w,movetime,75,0,98,checkmate,18833,30276
+field-1.3,1.3,"C02 French Defense: Advance Variation, Main Line",2800,b,movetime,75,0,131,checkmate,17440,21623.5
+field-1.3,1.3,"C02 French Defense: Advance Variation, Main Line",2800,w,movetime,75,0,114,checkmate,18039,21872
+field-1.3,1.3,"E82 King's Indian Defense: Saemisch Variation, Double Fianchetto",2800,b,movetime,75,0,179,checkmate,18071,21259.0
+field-1.3,1.3,"E82 King's Indian Defense: Saemisch Variation, Double Fianchetto",2800,w,movetime,75,0,196,checkmate,21461.5,35541.5
+field-1.3,1.3,B00 St. George Defense,2800,b,movetime,75,0,103,checkmate,11246,20846.0
+field-1.3,1.3,B00 St. George Defense,2800,w,movetime,75,0,86,checkmate,14387,25239
+field-1.3,1.3,A00 Van Geet Opening,2800,b,movetime,75,0,59,checkmate,11694,20820.5
+field-1.3,1.3,A00 Van Geet Opening,2800,w,movetime,75,0,218,checkmate,25742,29300
+field-1.3,1.3,D02 Queen's Pawn Game: Zukertort Variation,2800,b,movetime,75,0,153,checkmate,15938.0,24121
+field-1.3,1.3,D02 Queen's Pawn Game: Zukertort Variation,2800,w,movetime,75,1,123,checkmate,20231.5,22051
+field-1.3,1.3,D30 Queen's Gambit Declined,2800,b,movetime,75,0,151,checkmate,9069,26019.0
+field-1.3,1.3,D30 Queen's Gambit Declined,2800,w,movetime,75,0,202,checkmate,19054,22518
+field-1.3,1.3,D31 Semi-Slav Defense: Noteboom Variation,2800,b,movetime,75,1,114,checkmate,15966,23832
+field-1.3,1.3,D31 Semi-Slav Defense: Noteboom Variation,2800,w,movetime,75,1,87,checkmate,18467.0,22905
+field-1.3,1.3,B50 Sicilian Defense,2800,b,movetime,75,0,161,checkmate,12269.0,14723
+field-1.3,1.3,B50 Sicilian Defense,2800,w,movetime,75,1,83,checkmate,10135.5,14831
+field-1.3,1.3,"E38 Nimzo-Indian Defense: Classical Variation, Berlin Variation",2800,b,movetime,75,0,221,checkmate,20777.0,15611
+field-1.3,1.3,"E38 Nimzo-Indian Defense: Classical Variation, Berlin Variation",2800,w,movetime,75,1,127,checkmate,7791.5,7526
+field-1.3,1.3,"B73 Sicilian Defense: Dragon Variation, Classical Variation, Battery Variation",2800,b,movetime,75,0,209,checkmate,18025.5,22424
+field-1.3,1.3,"B73 Sicilian Defense: Dragon Variation, Classical Variation, Battery Variation",2800,w,movetime,75,0,120,checkmate,13767.0,19066.5
+field-1.3,1.3,E32 Nimzo-Indian Defense: Classical Variation,2800,b,movetime,75,0,89,checkmate,13259.5,21884
+field-1.3,1.3,E32 Nimzo-Indian Defense: Classical Variation,2800,w,movetime,75,0,218,checkmate,17656,29059
+nodes-1.2,1.2,Scotch Four Knights,2800,b,nodes,20000,0,281,checkmate,12393,20012.0
+nodes-1.2,1.2,Scotch Four Knights,2800,w,nodes,20000,0,200,checkmate,11810,20010
+nodes-1.2,1.2,Closed Spanish,2800,b,nodes,20000,0,289,checkmate,12645.0,20013
+nodes-1.2,1.2,Closed Spanish,2800,w,nodes,20000,0,124,checkmate,11261.5,20017.0
+nodes-1.2,1.2,Italian Pianissimo,2800,b,nodes,20000,0,117,checkmate,11481,20012.5
+nodes-1.2,1.2,Italian Pianissimo,2800,w,nodes,20000,1,75,checkmate,14341,20009.0
+nodes-1.2,1.2,Scandinavian,2800,b,nodes,20000,0,113,checkmate,10640.0,20010
+nodes-1.2,1.2,Scandinavian,2800,w,nodes,20000,1,63,checkmate,12195.5,20012
+nodes-1.2,1.2,Najdorf English Attack,2800,b,nodes,20000,0,139,checkmate,9180.0,20012
+nodes-1.2,1.2,Najdorf English Attack,2800,w,nodes,20000,0.5,237,fifty moves,12380.5,20013
+nodes-1.2,1.2,Dragon,2800,b,nodes,20000,0,245,checkmate,12737.5,20012
+nodes-1.2,1.2,Dragon,2800,w,nodes,20000,0,56,checkmate,11328.0,20012.0
+nodes-1.2,1.2,Sveshnikov,2800,b,nodes,20000,0,111,checkmate,13483,20012.5
+nodes-1.2,1.2,Sveshnikov,2800,w,nodes,20000,1,61,checkmate,13479,20011.0
+nodes-1.2,1.2,Rossolimo,2800,b,nodes,20000,0,161,checkmate,13455.5,20014
+nodes-1.2,1.2,Rossolimo,2800,w,nodes,20000,0,116,checkmate,12231.5,20011.0
+nodes-1.2,1.2,French Winawer,2800,b,nodes,20000,0,121,checkmate,12040.5,20010
+nodes-1.2,1.2,French Winawer,2800,w,nodes,20000,0,254,checkmate,12499,20011
+nodes-1.2,1.2,French Advance,2800,b,nodes,20000,0,55,checkmate,12115,20007.5
+nodes-1.2,1.2,French Advance,2800,w,nodes,20000,0,170,checkmate,12638,20014
+nodes-1.2,1.2,Caro Panov,2800,b,nodes,20000,0,169,checkmate,12658.0,20012
+nodes-1.2,1.2,Caro Panov,2800,w,nodes,20000,0,166,checkmate,11763,20010
+nodes-1.2,1.2,Pirc Austrian,2800,b,nodes,20000,0,175,checkmate,13660,20008.0
+nodes-1.2,1.2,Pirc Austrian,2800,w,nodes,20000,0,242,checkmate,11834,20013
+nodes-1.2,1.2,QGD exchange,2800,b,nodes,20000,0,173,checkmate,12654,20013.0
+nodes-1.2,1.2,QGD exchange,2800,w,nodes,20000,0,204,checkmate,12581,20013
+nodes-1.2,1.2,Semi-Slav Meran,2800,b,nodes,20000,0,143,checkmate,12467,20014.5
+nodes-1.2,1.2,Semi-Slav Meran,2800,w,nodes,20000,0,66,checkmate,12376,20011
+nodes-1.2,1.2,Slav main line,2800,b,nodes,20000,0,181,checkmate,12136.5,20012
+nodes-1.2,1.2,Slav main line,2800,w,nodes,20000,0.5,123,repetition,12993.0,20014
+nodes-1.2,1.2,Nimzo Rubinstein,2800,b,nodes,20000,0,135,checkmate,13357.0,20009
+nodes-1.2,1.2,Nimzo Rubinstein,2800,w,nodes,20000,0,64,checkmate,5627,20006
+nodes-1.2,1.2,Modern Benoni,2800,b,nodes,20000,1,90,checkmate,11434.5,20010.0
+nodes-1.2,1.2,Modern Benoni,2800,w,nodes,20000,0,68,checkmate,13356,20014
+nodes-1.2,1.2,Open Catalan,2800,b,nodes,20000,0,65,checkmate,13831,20009.0
+nodes-1.2,1.2,Open Catalan,2800,w,nodes,20000,0,130,checkmate,11014.5,20012.0
+nodes-1.2,1.2,Kings Indian classical,2800,b,nodes,20000,0,101,checkmate,10911.0,20009
+nodes-1.2,1.2,Kings Indian classical,2800,w,nodes,20000,0,140,checkmate,11320.0,20013.0
+nodes-1.2,1.2,Dutch Leningrad,2800,b,nodes,20000,0,185,checkmate,13255,20009.0
+nodes-1.2,1.2,Dutch Leningrad,2800,w,nodes,20000,0,184,checkmate,11615,20012
+nodes-1.2,1.2,Trompowsky,2800,b,nodes,20000,0,109,checkmate,10828,20013.0
+nodes-1.2,1.2,Trompowsky,2800,w,nodes,20000,0,206,checkmate,11742.0,20013.0
+nodes-1.2,1.2,English Botvinnik,2800,b,nodes,20000,0,157,checkmate,13732.0,20014
+nodes-1.2,1.2,English Botvinnik,2800,w,nodes,20000,0,122,checkmate,11931,20015
+nodes-1.2,1.2,Hedgehog,2800,b,nodes,20000,0,57,checkmate,13961.0,20014
+nodes-1.2,1.2,Hedgehog,2800,w,nodes,20000,0,226,checkmate,13019,20011
+nodes-1.2,1.2,Double fianchetto,2800,b,nodes,20000,0,97,checkmate,10930.5,20007
+nodes-1.2,1.2,Double fianchetto,2800,w,nodes,20000,0,76,checkmate,8709.5,20018.0
+nodes-1.3,1.3,Scotch Four Knights,2800,b,nodes,20000,0,207,checkmate,12992.0,20013
+nodes-1.3,1.3,Scotch Four Knights,2800,w,nodes,20000,0,90,checkmate,8985.0,20012.0
+nodes-1.3,1.3,Closed Spanish,2800,b,nodes,20000,1,160,checkmate,13358.5,20009.5
+nodes-1.3,1.3,Closed Spanish,2800,w,nodes,20000,0.5,395,material,13426.0,20013
+nodes-1.3,1.3,Italian Pianissimo,2800,b,nodes,20000,1,132,checkmate,13049,20011
+nodes-1.3,1.3,Italian Pianissimo,2800,w,nodes,20000,0,70,checkmate,7083.5,20010.0
+nodes-1.3,1.3,Scandinavian,2800,b,nodes,20000,0,41,checkmate,8727.0,20014
+nodes-1.3,1.3,Scandinavian,2800,w,nodes,20000,0,130,checkmate,13221,20014
+nodes-1.3,1.3,Najdorf English Attack,2800,b,nodes,20000,1,82,checkmate,13173.5,20012.0
+nodes-1.3,1.3,Najdorf English Attack,2800,w,nodes,20000,0,88,checkmate,13661,20012
+nodes-1.3,1.3,Dragon,2800,b,nodes,20000,0,89,checkmate,9956.5,20009
+nodes-1.3,1.3,Dragon,2800,w,nodes,20000,0,178,checkmate,12919,20011
+nodes-1.3,1.3,Sveshnikov,2800,b,nodes,20000,0,121,checkmate,14222.5,20014
+nodes-1.3,1.3,Sveshnikov,2800,w,nodes,20000,0,124,checkmate,12496.0,20012.5
+nodes-1.3,1.3,Rossolimo,2800,b,nodes,20000,0,91,checkmate,14349,20013.5
+nodes-1.3,1.3,Rossolimo,2800,w,nodes,20000,0,58,checkmate,12670,20008
+nodes-1.3,1.3,French Winawer,2800,b,nodes,20000,0,117,checkmate,13267.5,20010
+nodes-1.3,1.3,French Winawer,2800,w,nodes,20000,0.5,336,fifty moves,12246.5,20014.0
+nodes-1.3,1.3,French Advance,2800,b,nodes,20000,0,65,checkmate,11808.0,20013
+nodes-1.3,1.3,French Advance,2800,w,nodes,20000,0,186,checkmate,14315,20012
+nodes-1.3,1.3,Caro Panov,2800,b,nodes,20000,0,167,checkmate,12382,20010.0
+nodes-1.3,1.3,Caro Panov,2800,w,nodes,20000,0,160,checkmate,12316.5,20009.0
+nodes-1.3,1.3,Pirc Austrian,2800,b,nodes,20000,1,94,checkmate,13561,20008
+nodes-1.3,1.3,Pirc Austrian,2800,w,nodes,20000,0,76,checkmate,12289.0,20012.5
+nodes-1.3,1.3,QGD exchange,2800,b,nodes,20000,0,55,checkmate,13752.5,20011
+nodes-1.3,1.3,QGD exchange,2800,w,nodes,20000,0,158,checkmate,13427.5,20014.0
+nodes-1.3,1.3,Semi-Slav Meran,2800,b,nodes,20000,0,217,checkmate,12844.0,20013
+nodes-1.3,1.3,Semi-Slav Meran,2800,w,nodes,20000,0,132,checkmate,12081.5,20011.0
+nodes-1.3,1.3,Slav main line,2800,b,nodes,20000,1,92,checkmate,14493.5,20008.5
+nodes-1.3,1.3,Slav main line,2800,w,nodes,20000,0,322,checkmate,12037,20013
+nodes-1.3,1.3,Nimzo Rubinstein,2800,b,nodes,20000,0,87,checkmate,11499.5,20011
+nodes-1.3,1.3,Nimzo Rubinstein,2800,w,nodes,20000,0,66,checkmate,10796.5,20016.0
+nodes-1.3,1.3,Modern Benoni,2800,b,nodes,20000,0,117,checkmate,9271,20013.0
+nodes-1.3,1.3,Modern Benoni,2800,w,nodes,20000,0,122,checkmate,12467.5,20013.5
+nodes-1.3,1.3,Open Catalan,2800,b,nodes,20000,0,231,checkmate,13115.5,20010
+nodes-1.3,1.3,Open Catalan,2800,w,nodes,20000,0,134,checkmate,13719.0,20013.0
+nodes-1.3,1.3,Kings Indian classical,2800,b,nodes,20000,0,99,checkmate,13495,20011.0
+nodes-1.3,1.3,Kings Indian classical,2800,w,nodes,20000,0,118,checkmate,11378,20011
+nodes-1.3,1.3,Dutch Leningrad,2800,b,nodes,20000,0,67,checkmate,2712.5,20011
+nodes-1.3,1.3,Dutch Leningrad,2800,w,nodes,20000,0,148,checkmate,13763,20011
+nodes-1.3,1.3,Trompowsky,2800,b,nodes,20000,1,72,checkmate,12474,20011
+nodes-1.3,1.3,Trompowsky,2800,w,nodes,20000,0,112,checkmate,12685,20010
+nodes-1.3,1.3,English Botvinnik,2800,b,nodes,20000,1,148,checkmate,12545.0,20012.5
+nodes-1.3,1.3,English Botvinnik,2800,w,nodes,20000,0,206,checkmate,13664,20014
+nodes-1.3,1.3,Hedgehog,2800,b,nodes,20000,0,211,checkmate,12092,20011.5
+nodes-1.3,1.3,Hedgehog,2800,w,nodes,20000,0,168,checkmate,13146.0,20013.5
+nodes-1.3,1.3,Double fianchetto,2800,b,nodes,20000,0,87,checkmate,11762,20010.0
+nodes-1.3,1.3,Double fianchetto,2800,w,nodes,20000,0,186,checkmate,11361,20012
+duel,1.3,Vienna,previous,b,nodes,16000,0.5,211,repetition,10004.0,10148
+duel,1.3,Vienna,previous,w,nodes,16000,0.5,116,material,10229,10865
+duel,1.3,Petroff,previous,b,nodes,16000,0.5,254,material,10933,10423
+duel,1.3,Petroff,previous,w,nodes,16000,1,107,checkmate,11014.0,11365
+duel,1.3,Four Knights,previous,b,nodes,16000,1,130,checkmate,10129,11283
+duel,1.3,Four Knights,previous,w,nodes,16000,0.5,193,fifty moves,11609,10868.5
+duel,1.3,Ruy Lopez Berlin,previous,b,nodes,16000,0,125,checkmate,10512.5,10388
+duel,1.3,Ruy Lopez Berlin,previous,w,nodes,16000,0,92,checkmate,9378.5,8976.0
+duel,1.3,Sicilian Alapin,previous,b,nodes,16000,1,122,checkmate,9524,10114
+duel,1.3,Sicilian Alapin,previous,w,nodes,16000,1,101,checkmate,9581,8400.0
+duel,1.3,Sicilian Taimanov,previous,b,nodes,16000,0,135,checkmate,9384,9722.0
+duel,1.3,Sicilian Taimanov,previous,w,nodes,16000,1,143,checkmate,10906.5,8698
+duel,1.3,Caro Advance,previous,b,nodes,16000,1,212,checkmate,8746.0,9359.0
+duel,1.3,Caro Advance,previous,w,nodes,16000,0,88,checkmate,10915.5,10732.0
+duel,1.3,French Tarrasch,previous,b,nodes,16000,0,133,checkmate,9216.0,9100
+duel,1.3,French Tarrasch,previous,w,nodes,16000,1,109,checkmate,9579,9603.0
+duel,1.3,London,previous,b,nodes,16000,1,102,checkmate,10244,10024
+duel,1.3,London,previous,w,nodes,16000,1,111,checkmate,10896.0,10295
+duel,1.3,Queen’s Gambit Accepted,previous,b,nodes,16000,1,110,checkmate,9407,9336
+duel,1.3,Queen’s Gambit Accepted,previous,w,nodes,16000,0,116,checkmate,10769.5,10687.0
+duel,1.3,Exchange Slav,previous,b,nodes,16000,0,161,checkmate,10095.0,10181
+duel,1.3,Exchange Slav,previous,w,nodes,16000,0,82,checkmate,9732,7867
+duel,1.3,Bogo-Indian,previous,b,nodes,16000,0.5,89,repetition,11086.0,9636
+duel,1.3,Bogo-Indian,previous,w,nodes,16000,1,125,checkmate,10063,9255.5
+duel,1.3,Grünfeld,previous,b,nodes,16000,0.5,120,repetition,11617.5,11222.0
+duel,1.3,Grünfeld,previous,w,nodes,16000,0,200,checkmate,10686.0,9420.5
+duel,1.3,Queen’s Indian,previous,b,nodes,16000,1,126,checkmate,10413,10357
+duel,1.3,Queen’s Indian,previous,w,nodes,16000,0,78,checkmate,10570,10625
+duel,1.3,Réti,previous,b,nodes,16000,1,98,checkmate,10929,10493
+duel,1.3,Réti,previous,w,nodes,16000,1,119,checkmate,10617.5,9372
+duel,1.3,Symmetrical English,previous,b,nodes,16000,1,150,checkmate,10821,10205
+duel,1.3,Symmetrical English,previous,w,nodes,16000,1,117,checkmate,9946,9133.0

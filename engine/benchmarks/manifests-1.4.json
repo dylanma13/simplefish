@@ -1,0 +1,74 @@
+[
+  {
+    "engine": "915ce7ff710ccbbabc5802468bf3e94dd010a51e50cabefeaded39f4e0dbe95a",
+    "control": [
+      "nodes",
+      20000,
+      80,
+      "2600,2800,3000",
+      "circuit"
+    ],
+    "opponent": "a8fbc05ec6920b56d7485826dcb02c5ffd2826bcbf751cf973046f237a9096f1",
+    "schedule": "1de1a0e55a93da92691ee459d6edae4fc688ed0ee4aaa194fecc9c69205106a5"
+  },
+  {
+    "engine": "915ce7ff710ccbbabc5802468bf3e94dd010a51e50cabefeaded39f4e0dbe95a",
+    "control": [
+      "movetime",
+      75,
+      80,
+      "2600,2800,3000",
+      "circuit"
+    ],
+    "opponent": "a8fbc05ec6920b56d7485826dcb02c5ffd2826bcbf751cf973046f237a9096f1",
+    "schedule": "1de1a0e55a93da92691ee459d6edae4fc688ed0ee4aaa194fecc9c69205106a5"
+  },
+  {
+    "engine": "915ce7ff710ccbbabc5802468bf3e94dd010a51e50cabefeaded39f4e0dbe95a",
+    "control": [
+      "movetime",
+      250,
+      80,
+      "2800",
+      "circuit"
+    ],
+    "opponent": "a8fbc05ec6920b56d7485826dcb02c5ffd2826bcbf751cf973046f237a9096f1",
+    "schedule": "1de1a0e55a93da92691ee459d6edae4fc688ed0ee4aaa194fecc9c69205106a5"
+  },
+  {
+    "engine": "915ce7ff710ccbbabc5802468bf3e94dd010a51e50cabefeaded39f4e0dbe95a",
+    "control": [
+      "nodes",
+      40000,
+      40,
+      "previous",
+      "circuit"
+    ],
+    "opponent": "c4d61256aff24429479d682e71fe262d6e2496dc8b2014395103fc5b92403974",
+    "schedule": "1de1a0e55a93da92691ee459d6edae4fc688ed0ee4aaa194fecc9c69205106a5"
+  },
+  {
+    "engine": "915ce7ff710ccbbabc5802468bf3e94dd010a51e50cabefeaded39f4e0dbe95a",
+    "control": [
+      "nodes",
+      20000,
+      24,
+      "2800",
+      "challenge"
+    ],
+    "opponent": "a8fbc05ec6920b56d7485826dcb02c5ffd2826bcbf751cf973046f237a9096f1",
+    "schedule": "3b48e5d1cb8fff018372f2632b3bb3dcf8ce5bc1547a0960b1d7395e64cb0735"
+  },
+  {
+    "engine": "915ce7ff710ccbbabc5802468bf3e94dd010a51e50cabefeaded39f4e0dbe95a",
+    "control": [
+      "movetime",
+      75,
+      80,
+      "full",
+      "circuit"
+    ],
+    "opponent": "a8fbc05ec6920b56d7485826dcb02c5ffd2826bcbf751cf973046f237a9096f1",
+    "schedule": "1de1a0e55a93da92691ee459d6edae4fc688ed0ee4aaa194fecc9c69205106a5"
+  }
+]

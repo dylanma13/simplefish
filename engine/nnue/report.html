@@ -1,0 +1,114 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SimpleFish 1.4 · Test results</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f9f9f5;color:#202722;font:16px/1.55 system-ui,sans-serif;font-variant-numeric:tabular-nums}main{width:min(1080px,92vw);margin:auto;padding-bottom:80px}header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:23px 0;border-bottom:2px solid #28372e}header b{font-size:22px;letter-spacing:-.05em}nav{display:flex;flex-wrap:wrap;gap:8px 18px}a{color:#28543e;font-size:14px;text-underline-offset:4px}h1,h2,h3{font-family:Georgia,serif;line-height:1.12;font-weight:500;text-wrap:balance}h1{font-size:clamp(38px,5.7vw,64px);letter-spacing:-.04em;margin:36px 0 15px}h2{font-size:33px;letter-spacing:-.03em;margin:0 0 18px}h3{font-size:23px;margin:17px 0 8px}p{max-width:78ch;margin:10px 0 16px}.lead{font-size:19px;color:#44534a}small,.hint{font-size:14px;color:#57645d}.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.12em;font-weight:700;color:#38674d}section{margin-top:38px;padding-top:28px;border-top:1px solid #bac6ba}table{border-collapse:collapse;width:100%;font-size:15px;white-space:nowrap}.scroll{overflow:auto;margin:12px 0 16px}th,td{padding:10px 13px;text-align:right;border-bottom:1px solid #d9dfd9}td:first-child,th:first-child{text-align:left}th{font-size:13px;background:#e6ebe4;color:#43564a}tr:last-child td{border-bottom:1px solid #a6b1a7}td:last-child{color:#16593a;font-weight:650}select,button,input{font:inherit;color:inherit;border:1px solid #a8b5ab;padding:9px;background:white;border-radius:5px;max-width:100%}button,select{cursor:pointer}button:hover{background:#e3eade}button:disabled{opacity:.4}input[type=range]{flex:1;accent-color:#285c44;min-width:60px}.tools{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:10px 0}.grid{display:grid;grid-template-columns:minmax(240px,390px) 1fr;gap:32px;margin-top:20px}.board{display:grid;grid-template-columns:repeat(8,1fr);aspect-ratio:1;container-type:inline-size;box-shadow:0 1px 5px #0001}.board span{background:#eff0d6;display:grid;place-items:center;font:10.4cqw/1 'DejaVu Sans','Segoe UI Symbol',serif;color:#242924}.board .dark{background:#7d9d73}.board .white{color:white;-webkit-text-stroke:1px #313c36;text-shadow:0 1px 2px #253b30}.board .last{box-shadow:inset 0 0 0 100px #f8da4266}article{min-width:0}article p{font-size:16px}.line{background:#ebefe7;border-left:3px solid #779470;padding:14px;margin:15px 0;overflow-wrap:anywhere}.line b{display:block;font-size:13px;color:#416447;margin-bottom:4px}pre{padding:20px;background:#19291f;color:#e7efe6;white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.65 ui-monospace,monospace}details{padding:12px 0}summary{cursor:pointer;font-weight:600}#match,#fixture{width:100%}#read{margin-top:0}#pick{flex:1}#tests .scroll{margin-bottom:25px}footer{padding-top:22px;margin-top:25px;border-top:2px solid;color:#506055}
+@media(max-width:740px){header{align-items:start;flex-direction:column}.grid{grid-template-columns:1fr;gap:14px}.board{max-width:390px;margin:auto}td,th{padding:8px}.tools select{font-size:14px}h2{font-size:28px}p{font-size:15px}}
+</style></head>
+<body><main>
+<header><b>♞ SimpleFish 1.4</b><nav><a href="#matches">Matches</a><a href="#lessons">Explanations</a><a href="#tests">Accuracy</a><a href="#net">Training</a><a href="#games">Game files</a></nav></header>
+<h1>How strong is SimpleFish?</h1>
+<p class="lead" id="lead"></p>
+<p>Every game starts from a fixed opening, with a second game reversing colors. The opening book stays off. Each player receives only the position and move history. The rating tests use Stockfish 18 Lite WASM with its strength limiter enabled.</p>
+<section id="matches"><div class="eyebrow">01 &nbsp; Playing strength</div><h2>The effect of the search budget</h2>
+<div id="primary"></div><p class="hint">W–D–L is from SimpleFish’s perspective. Performance fits the observed score against the nominal UCI settings. The 95% bootstrap interval resamples whole openings 10,000 times. It reflects sampling uncertainty within this test. Hardware, opening selection, the opponent’s calibration and the clock also matter. These estimates have no direct FIDE or online rating equivalent.</p>
+<div class="tools"><label for="ctrl">Breakdown</label><select id="ctrl"></select></div><div id="levels"></div><p id="timing"></p>
+<details open><summary>Version match, development test and unrestricted Stockfish</summary><div id="secondary"></div>
+<p>The 24 challenge openings were used during development. Their result is listed separately. The version duel used the archived 1.3 JAR on the first 40 openings of the 80-opening circuit. The last row switches the Stockfish limiter off at 75 ms. These three tests are excluded from the main estimates.</p></details>
+</section>
+<section id="lessons"><div class="eyebrow">02 &nbsp; Move by move</div><h2>Read the analysis on the board</h2>
+<p>Browse 13 grandmaster games and 12 club games. The board shows the position after the selected move. The reply line is one possible continuation. Critical grades can include Stockfish verification. These automatically generated explanations can still miss an idea or misjudge a sacrifice.</p>
+<select id="fixture" aria-label="Study game"></select>
+<div class="grid">
+<div><div class="board" id="diagram"></div><div class="tools"><button id="prev" aria-label="Previous move">←</button><input type="range" id="slider" aria-label="Move number" min="0" step="1"><button id="next" aria-label="Next move">→</button><small id="ply"></small></div></div>
+<article id="read" aria-live="polite"><div class="tools"><select id="pick" aria-label="Move"></select></div><div id="reason"></div></article>
+</div></section>
+<section id="tests"><div class="eyebrow">03 &nbsp; Accuracy</div><h2>Where the choices changed</h2>
+<p>The first two tables count exact first choices and moves inside Stockfish’s top three. Other moves can be equally good. The 600-position sample comes from the 25 replay games, so the two tables overlap.</p>
+<h3>Single line · 100,000 nodes</h3><div id="agreement"></div>
+<p class="hint">Original and validation were used in development. Fresh was held back for this release. The reference choices come from saved Stockfish analysis.</p>
+<h3>Three candidates · 40,000 nodes</h3><div id="replay"></div>
+<h3>Tactical puzzles · 20,000 nodes</h3><div id="puzzles"></div>
+<p class="hint">Correct first solution move on Lichess puzzles rated 1600–2799. Each rating band contributes equally. The held-back test split excludes puzzle roots found in training. The development split was used to compare experimental builds. Puzzle accuracy cannot be converted to Elo.</p>
+</section>
+<section id="net"><div class="eyebrow">04 &nbsp; Neural evaluation</div><h2>From a position to a score</h2>
+<p id="training"></p>
+<p>The engine maintains one sum for each player’s perspective. Moving a piece subtracts the feature for its old square and adds the feature for its new square. A change in the king’s context rebuilds that side’s sum. The scores below measure static evaluation against archive labels, with no move search.</p>
+<div id="quality"></div><p class="hint">Mean absolute error in centipawns. Close positions have teacher scores within ±250 cp. Validation helped select training epochs. Unseen positions come from the following million filtered records after the training cutoff. The deployed score combines learned and classical evaluation with special treatment for bare kings.</p>
+<details><summary>Model identity and sources</summary><p id="model" style="overflow-wrap:anywhere"></p><p>Training data, opening names and puzzle records are available under CC0 from <a href="https://database.lichess.org/">Lichess</a> and <a href="https://github.com/lichess-org/chess-openings">chess-openings</a>. Details and scripts accompany the source release.</p></details>
+</section>
+<section id="games"><div class="eyebrow">05 &nbsp; Match archive</div><h2>Inspect the recorded games</h2><p>Filter by budget, opponent, SimpleFish’s color and result. Copy a PGN into SimpleFish to analyze a game.</p>
+<div class="tools"><select id="budget" aria-label="Budget"></select><select id="rival" aria-label="Opponent"></select><select id="side" aria-label="Color"></select><select id="outcome" aria-label="Result"></select><small id="total"></small></div>
+<select id="match" aria-label="Recorded game"></select><pre id="pgn"></pre>
+</section><footer>SimpleFish 1.4 &nbsp;·&nbsp; Reproducible engine tests &nbsp;·&nbsp; This file works offline</footer></main>
+<script type="application/json" id="input">__RESULTS__</script>
+<script>
+const D=JSON.parse(document.querySelector('#input').textContent), $=id=>document.getElementById(id), n=v=>v.toLocaleString('en-US')
+const safe=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+function table(id,labels,rows){
+ $(id).innerHTML='<div class="scroll"><table><thead><tr>'+labels.map(x=>'<th>'+safe(x)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'
+}
+function option(id,s,v){$(id).add(new Option(s,v))}
+const wdl=t=>[t.wins,t.draws,t.losses].join('–')
+const line=t=>[wdl(t),t.points+' / '+t.n,(100*t.points/t.n).toFixed(1)+'%']
+const cols=['W–D–L','Points','Score']
+function main(id,controls){
+ table(id,['Control','Pairs',...cols,'Performance','95% interval'],controls.map(c=>[id==='secondary'?c.label+' · '+c.budget:c.budget,c.openings,...line(c),c.estimate??'—',c.interval?.join('–')??'—']))
+}
+const [nodes,timed,long]=D.controls
+$('lead').textContent='On 80 paired openings, the performance estimate was '+nodes.estimate+' at 20,000 nodes per move and '+timed.estimate+' at 75 milliseconds per move. A longer test at 250 milliseconds on '+long.openings+' of those openings scored '+long.points+'/'+long.n+' against the 2800 setting.'
+main('primary',D.controls.slice(0,3))
+main('secondary',D.controls.slice(3))
+D.controls.slice(0,3).forEach((c,i)=>option('ctrl',c.label,i))
+function levels(){
+ const c=D.controls[+$('ctrl').value]
+ table('levels',['Stockfish setting',...cols],c.levels.map(l=>[l.level,...line(l)]))
+ $('timing').textContent='Measured median response times were '+c.timing[0].median+' ms for SimpleFish and '+c.timing[1].median+' ms for Stockfish, including communication overhead.'
+}
+$('ctrl').onchange=levels;levels()
+const labels=['Sample','Positions','1.3 first','1.3 top 3','1.4 first','1.4 top 3']
+table('agreement',labels,D.agreement);table('replay',labels,D.replay)
+table('puzzles',['Split','Puzzles','1.3 solved','1.4 solved'],D.puzzles)
+$('training').textContent='SimpleFish trained its own 788,740 parameters on '+n(D.network.train)+' unique positions. It uses 256 hidden units per perspective, four king contexts and four output heads. The repertoire adds 3,254 verified moves from 2,059 positions, kept separate from strength testing.'
+$('model').textContent='Network SHA-256 · '+D.network.sha256
+table('quality',['Split','Evaluator','Positions','MAE','Close MAE'],D.position.filter(x=>x.set.endsWith('-all')).map(r=>[r.set.split('-')[0],r.model,n(+r.positions),(+r.maeCp).toFixed(2),(+r.closeMaeCp).toFixed(2)]))
+const symbols={p:'♟',n:'♞',r:'♜',b:'♝',q:'♛',k:'♚'}
+const expand=fen=>fen.split(' ')[0].replaceAll('/','').replace(/[1-8]/g,v=>' '.repeat(+v))
+const current=()=>D.lessons[+$('fixture').value].rows
+function draw(i){
+ const rows=current();i=Math.max(0,Math.min(i,rows.length-1))
+ const r=rows[i],board=expand(r.fen),old=expand(i?rows[i-1].fen:'rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR')
+ $('slider').value=$('pick').value=i;$('prev').disabled=!i;$('next').disabled=i===rows.length-1;$('ply').textContent=(i+1)+' / '+rows.length
+ $('diagram').innerHTML=[...board].map((v,j)=>'<span class="'+((j+Math.floor(j/8))%2?'dark ':'')+(v===v.toUpperCase()?'white ':'')+(v!==old[j]?'last':'')+'">'+(symbols[v.toLowerCase()]??'')+'</span>').join('')
+ const line=(label,s)=>s?'<div class="line"><b>'+label+'</b>'+safe(s)+'</div>':''
+ $('reason').innerHTML='<div class="eyebrow">'+safe(r.move+' · '+r.grade)+'</div><h3>'+safe(r.title)+'</h3><p>'+safe(r.why)+'</p>'+(r.follow?'<p>'+safe(r.follow)+'</p>':'')+line('Possible continuation',r.variation)+line('If accepted',r.accepted)+(r.comparison?.text?line('Compare with '+safe(r.comparison.other),r.comparison.text):'')
+}
+D.lessons.forEach((g,i)=>option('fixture',g.group+' · '+g.title,i))
+function changeGame(ply=0){
+ $('pick').replaceChildren()
+ current().forEach((r,i)=>option('pick',r.move+' · '+r.grade,i))
+ $('slider').max=current().length-1;draw(ply)
+}
+$('fixture').value='15';changeGame(26)
+$('fixture').onchange=()=>changeGame()
+$('pick').onchange=e=>draw(+e.target.value);$('slider').oninput=e=>draw(+e.target.value)
+$('prev').onclick=()=>draw(+$('pick').value-1);$('next').onclick=()=>draw(+$('pick').value+1)
+window.addEventListener('keydown',e=>{
+ if(!['ArrowLeft','ArrowRight'].includes(e.key)||['SELECT','INPUT'].includes(e.target.tagName))return
+ const rect=$('diagram').getBoundingClientRect()
+ if(rect.bottom<0||rect.top>innerHeight)return
+ e.preventDefault();draw(+$('pick').value+(e.key==='ArrowRight'?1:-1))
+})
+const filters=['budget','rival','side','outcome'],all=['All tests','All opponents','Both colors','All results']
+filters.forEach((id,i)=>{
+ option(id,all[i],'')
+ for(const v of new Set(D.games.map(x=>x[i])))option(id,!i?D.controls.find(c=>c.slug===v).label:i===1&&v==='1.3'?'SimpleFish 1.3':v==='full'?'Unrestricted Stockfish':v,v)
+ $(id).onchange=filter
+})
+function show(){const g=D.games[+$('match').value];$('pgn').textContent=$('match').options.length?g[5]:'No games match these filters.'}
+function filter(){
+ $('match').replaceChildren()
+ D.games.forEach((g,i)=>{if(filters.every((id,j)=>!$(id).value||$(id).value===g[j]))option('match',g[4]+' · '+g[1]+' · '+g[2]+' · '+g[3],i)})
+ $('total').textContent=$('match').options.length+' games';show()
+}
+$('match').onchange=show;filter()
+</script></body></html>

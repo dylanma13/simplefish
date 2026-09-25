@@ -1,0 +1,18 @@
+Overlap test 01mvq
+Overlap development 037kN
+Overlap test 01Tlc
+Overlap development 00WoW
+Overlap development 0ASiF
+Overlap test 05VnQ
+Overlap development 01zXC
+Overlap development 00s9T
+Overlap test 03QZ3
+Overlap development 043nO
+Overlap reserve 0Qfps
+Overlap test 02E9M
+Overlap development 04kbx
+Overlap development 012wW
+Overlap development 01StO
+Overlap development 00Rue
+Overlap development 02xQE
+36000000 training records checked. Blocked matches 0. Puzzle-root overlaps 17

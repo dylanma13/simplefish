@@ -1,0 +1,35 @@
+{
+  "engine": "SimpleFish 1.4",
+  "format": "SFN1",
+  "sha256": "e526d2b3a6bbad599ab59fb9e09ec0867efab3555f813b10b92aa4bf7697b98f",
+  "jar": "915ce7ff710ccbbabc5802468bf3e94dd010a51e50cabefeaded39f4e0dbe95a",
+  "referenceJar": "c4d61256aff24429479d682e71fe262d6e2496dc8b2014395103fc5b92403974",
+  "bytes": 1577512,
+  "inputs": 3072,
+  "hidden": 256,
+  "perspectives": 2,
+  "phaseHeads": 4,
+  "parameters": 788740,
+  "nnuePercent": 80,
+  "source": [
+    "https://database.lichess.org/lichess_db_eval.jsonl.zst",
+    "22553228074",
+    "\"6b0fc34a-54046f32a\""
+  ],
+  "prefixChunks": 633,
+  "chunkBytes": 8388608,
+  "read": 82256201,
+  "trainingPool": 37293401,
+  "train": 36000000,
+  "validationAtFreeze": 735017,
+  "validationAll": 760289,
+  "postCutoff": 1000000,
+  "epochs": 59,
+  "compiler": "g++ 14.2.0 x86-64",
+  "trainingLogs": [
+    "c256.log",
+    "d256share.log",
+    "e256.log",
+    "f256.log"
+  ]
+}

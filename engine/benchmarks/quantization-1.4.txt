@@ -1,0 +1,2 @@
+512 exact predictions, rounding MAE 1.192 cp, max 7.017 cp
+Validation sample teacher MAE, quantized 79.23 cp, float 79.24 cp, classical 116.75 cp

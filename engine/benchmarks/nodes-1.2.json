@@ -1,0 +1,34 @@
+{
+  "budget": "nodes 20000",
+  "openings": 24,
+  "n": 48,
+  "wins": 4,
+  "draws": 2,
+  "losses": 42,
+  "points": 5,
+  "estimate": 2426,
+  "interval": [
+    2203,
+    2545
+  ],
+  "timing": [
+    {
+      "mean": 35.5,
+      "median": 23
+    },
+    {
+      "mean": 52.68,
+      "median": 29
+    }
+  ],
+  "levels": [
+    {
+      "level": 2800,
+      "n": 48,
+      "wins": 4,
+      "draws": 2,
+      "losses": 42,
+      "points": 5
+    }
+  ]
+}

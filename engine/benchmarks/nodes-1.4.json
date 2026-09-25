@@ -1,0 +1,50 @@
+{
+  "budget": "nodes 20000",
+  "openings": 80,
+  "n": 480,
+  "wins": 259,
+  "draws": 89,
+  "losses": 132,
+  "points": 303.5,
+  "estimate": 2914,
+  "interval": [
+    2888,
+    2940
+  ],
+  "timing": [
+    {
+      "mean": 41.51,
+      "median": 37
+    },
+    {
+      "mean": 41.47,
+      "median": 35
+    }
+  ],
+  "levels": [
+    {
+      "level": 2600,
+      "n": 160,
+      "wins": 132,
+      "draws": 10,
+      "losses": 18,
+      "points": 137
+    },
+    {
+      "level": 2800,
+      "n": 160,
+      "wins": 75,
+      "draws": 36,
+      "losses": 49,
+      "points": 93
+    },
+    {
+      "level": 3000,
+      "n": 160,
+      "wins": 52,
+      "draws": 43,
+      "losses": 65,
+      "points": 73.5
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "budget": "movetime 250",
+  "openings": 80,
+  "n": 160,
+  "wins": 102,
+  "draws": 33,
+  "losses": 25,
+  "points": 118.5,
+  "estimate": 2982,
+  "interval": [
+    2929,
+    3041
+  ],
+  "timing": [
+    {
+      "mean": 238.22,
+      "median": 251
+    },
+    {
+      "mean": 248.01,
+      "median": 251
+    }
+  ],
+  "levels": [
+    {
+      "level": 2800,
+      "n": 160,
+      "wins": 102,
+      "draws": 33,
+      "losses": 25,
+      "points": 118.5
+    }
+  ]
+}

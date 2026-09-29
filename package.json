@@ -3,6 +3,7 @@
   "private": true,
   "scripts": {
     "start": "npm run build && java -cp engine/out Server",
+    "test": "tsx --test test.mjs tests/*.test.ts",
     "build": "node engine/build.mjs && tsc && node build.mjs",
     "db:start": "node supabase/local/start.mjs",
     "db:stop": "node supabase/local/start.mjs --stop",

@@ -7,6 +7,7 @@
     "build": "node engine/build.mjs && tsc && node build.mjs",
     "db:start": "node supabase/local/start.mjs",
     "db:stop": "node supabase/local/start.mjs --stop",
+    "test:browser": "playwright test",
     "test:auth": "node tests/auth.mjs",
     "engine:build": "node engine/build.mjs",
     "engine:uci": "java -cp engine/out simplefish.Uci",
